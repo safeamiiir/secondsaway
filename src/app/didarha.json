@@ -1,13 +1,13 @@
 {
     "THIRTEENTH": {
-        "time": "2026-12-22T23:00:00Z",
-        "endAt": "2027-18-22T14:10:00Z",
+        "time": "2026-12-23T00:45:00Z",
+        "endAt": "2027-01-19T14:10:00Z",
         "location": {
             "pre_marker": "Thirteenth Didar at ",
-            "name": "Marseille Saint-Charles",
+            "name": "EasyHotel Marseille",
             "position": [
-                43.304078,
-                5.3799907
+                43.310101,
+                5.3703289
             ]
         }
     },
